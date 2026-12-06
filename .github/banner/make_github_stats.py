@@ -38,14 +38,15 @@ AUTHOR = "TheSeydiCharyyev"
 OWN_PREFIXES = ("TheSeydiCharyyev/", "Shapak-Apps/")
 GITEA = "https://gitea.coracle.social"
 GITEA_PRS = [("coracle/flotilla", 385), ("coracle/flotilla", 652), ("coracle/flotilla", 858),
-             ("coracle/welshman", 118)]
+             ("coracle/flotilla", 900), ("coracle/welshman", 118)]
 
 # (name, subtitle, colour, repos); rows are drawn sorted by PR count
 AREAS = [
     ("Freedom Tech", "(Bitcoin, Lightning, Nostr)", "#f7931a", [
         "ZeusLN/zeus", "aljazceru/awesome-nostr", "divinevideo/divine-web", "divinevideo/divine-moderation-service",
         "divinevideo/divine-name-server", "nostr-protocol/nips", "nbd-wtf/nostr-tools", "VectorPrivacy/Vector",
-        "gitea:coracle/flotilla", "gitea:coracle/welshman", "hzrd149/applesauce"]),
+        "gitea:coracle/flotilla", "gitea:coracle/welshman", "hzrd149/applesauce", "coracle-social/coracle",
+        "teambtcmap/btcmap.org"]),
     ("React Foundation", "", "#3b8eea", [
         "storybookjs/storybook", "expo/expo", "thereactfoundation/react.foundation", "ant-design/ant-design"]),
     ("Web & mobile", "", "#e5534b", [
@@ -54,7 +55,7 @@ AREAS = [
         "Permissionless-Software-Foundation/psf-bch-api", "Permissionless-Software-Foundation/fulcrum-api"]),
     ("AI agents", "", "#a371f7", [
         "aaif-goose/goose", "ag-ui-protocol/ag-ui", "agentgateway/agentgateway", "agentgateway/website",
-        "modelcontextprotocol/rust-sdk", "block/buzz"]),
+        "modelcontextprotocol/rust-sdk", "block/buzz", "agentclientprotocol/typescript-sdk", "Mesh-LLM/mesh-llm"]),
     ("Identity", "", "#2ea043", [
         "hyperledger-identus/identity-portal", "hyperledger-identus/sdk-ts", "hyperledger-identus/cloud-agent"]),
     ("Education", "", "#db61a2", ["freeCodeCamp/freeCodeCamp", "mdn/content"]),
