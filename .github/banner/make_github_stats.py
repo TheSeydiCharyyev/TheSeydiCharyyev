@@ -52,7 +52,8 @@ AREAS = [
     ("Web & mobile", "", "#e5534b", [
         "pmndrs/zustand", "dogankaraarslan1/ciaorelated", "supabase/supabase-js", "supabase/ssr", "TanStack/query",
         "callstackincubator/react-native-harness", "medusajs/medusa", "calcom/cal.diy",
-        "Permissionless-Software-Foundation/psf-bch-api", "Permissionless-Software-Foundation/fulcrum-api"]),
+        "Permissionless-Software-Foundation/psf-bch-api", "Permissionless-Software-Foundation/fulcrum-api",
+        "SurgeDM/Surge"]),
     ("AI agents", "", "#a371f7", [
         "aaif-goose/goose", "ag-ui-protocol/ag-ui", "agentgateway/agentgateway", "agentgateway/website",
         "modelcontextprotocol/rust-sdk", "block/buzz", "agentclientprotocol/typescript-sdk", "Mesh-LLM/mesh-llm"]),
